@@ -1,0 +1,50 @@
+name: AOSP-XR Offline CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  offline-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run Python builder, baker, extractor, and installer unit tests
+        run: |
+          python3 -m unittest discover -s experiments/aosp-stage-c-init -p 'test_*.py' -v
+          python3 -m unittest discover -s experiments/foundation-965-camera-stability -p 'test_*.py' -v
+      - name: Run C++ host unit tests
+        run: |
+          g++ -std=c++17 -Wall -Wextra -Werror \
+            experiments/foundation-965-camera-stability/test_thermal_launcher.cpp \
+            -o /tmp/test_thermal_launcher
+          /tmp/test_thermal_launcher
+      - name: Guard against accidental proprietary binaries or private keys
+        run: |
+          python3 - << 'PY'
+          import pathlib, sys
+          forbidden_ext = {".img", ".apk", ".apex", ".pem", ".pk8", ".p12", ".jks", ".keystore", ".zip"}
+          bad = []
+          for p in pathlib.Path(".").rglob("*"):
+              if ".git" in p.parts or not p.is_file():
+                  continue
+              if p.suffix.lower() in forbidden_ext:
+                  bad.append(f"forbidden extension: {p}")
+              elif p.stat().st_size > 2 * 1024 * 1024:
+                  bad.append(f"oversized file (>2 MiB): {p} ({p.stat().st_size} B)")
+              else:
+                  head = p.read_bytes()[:64]
+                  if (b"PRIVATE " + b"KEY-----") in head:
+                      bad.append(f"private key header: {p}")
+          if bad:
+              print("FAIL: prohibited artifact(s) detected:\n" + "\n".join(bad), file=sys.stderr)
+              sys.exit(1)
+          print("PASS: zero forbidden binaries, oversized blobs, or private keys.")
+          PY
