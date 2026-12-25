@@ -1,0 +1,39 @@
+name: Bug Report
+description: Report a bug in the AOSP-XR builder, installer, or headset runtime
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Component
+      options:
+        - "aosp_xr_build.py (ota / partitions / boot / sign-kit)"
+        - "aosp_xr_install.py (fastboot / fastbootd / slot switching)"
+        - "Display / 90 Hz / Graphics"
+        - "6DoF SLAM / Passthrough / Controllers / Hands"
+        - "Audio / Wi-Fi / Bluetooth / Power / Suspend"
+        - "OpenXR / Android XR Apps"
+        - "Other"
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Git Commit / Release Tag
+      placeholder: "e.g. v0.1.0 or commit SHA"
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Host & Headset Environment
+      placeholder: "Host OS, Docker/native, headset firmware (.508 or .738), active slot (_a or _b), SELinux mode"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce & Logs
+      description: Never paste private keys, adbkey*, or personal calibration dumps.
+    validations:
+      required: true

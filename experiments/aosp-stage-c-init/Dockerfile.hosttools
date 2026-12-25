@@ -1,0 +1,53 @@
+# Lightweight Linux host-tools container for offline AOSP-XR Stage-C image assembly.
+# Bundles only open-source Debian/AOSP tools (zero Google/HTC/Qualcomm proprietary bytes,
+# zero nonprofit brand files). Host USB dumping and flashing stay native via aosp_xr_install.py.
+FROM debian:bookworm-slim
+
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    android-libbase \
+    android-sdk-ext4-utils \
+    android-sdk-libsparse-utils \
+    apksigner \
+    ca-certificates \
+    clang \
+    device-tree-compiler \
+    e2fsprogs \
+    libbrotli1 \
+    libbz2-1.0 \
+    libprotobuf-lite32 \
+    lld \
+    llvm \
+    lz4 \
+    openjdk-17-jre-headless \
+    openssl \
+    python3 \
+    secilc \
+    unzip \
+    zipalign \
+    && rm -rf /var/lib/apt/lists/* \
+    && useradd -m -u 1000 aosp
+
+# Mount point for AOSP host binaries not packaged in Debian (apexer, deapexer, checkfc,
+# checkvintf, e2fsdroid, lpunpack, avbtool, aosp-delta-patch, aosp-fec-encode).
+ENV AOSP_HOSTTOOLS_DIR=/opt/aosp-hosttools/bin
+ENV PATH="${AOSP_HOSTTOOLS_DIR}:/usr/sbin:/sbin:/usr/bin:/bin"
+
+WORKDIR /workspace
+# Copy ONLY explicit zero-brand source modules (never legacy docs, tests, or host artifacts).
+COPY experiments/aosp-stage-c-init/aosp_xr_build.py \
+     experiments/aosp-stage-c-init/build_clean_boot.py \
+     experiments/aosp-stage-c-init/bake_aosp_xr_partitions.py \
+     experiments/aosp-stage-c-init/extract_vive_965.py \
+     /workspace/experiments/aosp-stage-c-init/
+COPY experiments/aosp-stage-c-init/src/ /workspace/experiments/aosp-stage-c-init/src/
+COPY experiments/foundation-965-relay-b1/build_b1.py /workspace/experiments/foundation-965-relay-b1/
+COPY experiments/foundation-965-relay-b1/relay/ /workspace/experiments/foundation-965-relay-b1/relay/
+COPY experiments/foundation-965-b2-vk/build_b2_vk.py /workspace/experiments/foundation-965-b2-vk/
+COPY experiments/foundation-965-stage-c/relay_cfg/core.c \
+     experiments/foundation-965-stage-c/relay_cfg/relay.h \
+     /workspace/experiments/foundation-965-stage-c/relay_cfg/
+
+USER aosp
+ENTRYPOINT ["python3", "/workspace/experiments/aosp-stage-c-init/aosp_xr_build.py"]
+CMD ["--help"]

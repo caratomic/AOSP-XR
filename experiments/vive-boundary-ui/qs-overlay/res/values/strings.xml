@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shipping VST default Quick Settings tiles aligned with Galaxy XR (SM-I610):
+         restores boundary_placement, passthrough, ptwindow, floor; removes impress_editor. -->
+    <string name="quick_settings_tiles_default" translatable="false">internet,bt,boundary_placement,passthrough,ptwindow,recenter,travelmode,floor,mictoggle,screenrecord,screenshot,auto_spatialization,dark,dnd,cast,custom(com.android.permissioncontroller/.permission.service.v33.SafetyCenterQsTileService)</string>
+
+    <!-- Edit-sheet catalog: keeps showactualhands available on demand; removes impress_editor. -->
+    <string name="quick_settings_tiles_stock" translatable="false">internet,bt,boundary_placement,passthrough,ptwindow,recenter,travelmode,floor,mictoggle,screenrecord,screenshot,auto_spatialization,dark,dnd,cast,airplane,location,inversion,color_correction,font_scaling,showactualhands,custom(com.android.permissioncontroller/.permission.service.v33.SafetyCenterQsTileService)</string>
+</resources>

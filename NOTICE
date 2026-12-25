@@ -1,0 +1,13 @@
+AOSP-XR
+Copyright 2026 AOSP-XR Contributors (caratomic)
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party notices:
+- Build-time integration interfaces with upstream Android Open Source Project
+  (AOSP) components including libavb, Keymaster/Gatekeeper reference interfaces,
+  and Android host tools (Apache License 2.0).
+- HTC, VIVE, Google, Android XR, and Qualcomm are trademarks of their respective
+  owners. This independent open-source project is not affiliated with, endorsed
+  by, or sponsored by any of those companies, and distributes zero proprietary
+  firmware, system images, APKs, or private keys.

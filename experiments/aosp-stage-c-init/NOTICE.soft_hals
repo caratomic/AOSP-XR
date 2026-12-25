@@ -1,0 +1,14 @@
+Third-party license notices for AOSP pure-software HAL binaries
+(aosp_soft_km41, aosp_soft_gatekeeper) built for AOSP-XR.
+
+1. AOSP system/keymaster & hardware/interfaces/keymaster & hardware/interfaces/gatekeeper
+   License: Apache-2.0 (see AOSP system/keymaster/NOTICE for OCB/ISC notices).
+
+2. AOSP system/libcppbor & system/keymaster/cppcose
+   License: Apache-2.0.
+
+3. BoringSSL (headers & VNDK-30 compat shims for X509_set1_signature_algo/value)
+   License: OpenSSL / ISC (derived from external/boringssl).
+
+4. Tarsnap scrypt (external/scrypt/lib/crypto/crypto_scrypt-neon.c in aosp_soft_gatekeeper)
+   License: BSD-2-Clause (Copyright 2009 Colin Percival).

@@ -1,0 +1,25 @@
+name: New Headset Port Proposal
+description: Propose or coordinate porting the AOSP-XR spine to another unlocked XR headset
+labels: ["enhancement", "headset-port"]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Target Headset & SoC
+      placeholder: "e.g. Lynx R1 (XR2 Gen 1 / SM8250)"
+    validations:
+      required: true
+  - type: textarea
+    id: bootloader
+    attributes:
+      label: Bootloader & Stock Firmware Notes
+      description: Confirm whether the bootloader can be unlocked cleanly and how stock OS inputs are legally obtained by users.
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: Hardware Layer Scope
+      description: Outline display, tracking/SLAM, passthrough, audio, and sensor HAL differences from the reusable `aosp` spine.
+    validations:
+      required: true

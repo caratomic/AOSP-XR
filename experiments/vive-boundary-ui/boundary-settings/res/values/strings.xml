@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boundary_title">Boundary</string>
+    <string name="boundary_homepage_summary">Boundary size, placement, and floor level</string>
+    <string name="category_boundary">Boundary</string>
+    <string name="category_floor">Floor level</string>
+    <string name="category_oobe">Setup</string>
+    <string name="size_title">Large boundary (2.0 m)</string>
+    <string name="size_summary_small">Currently Small (1.5 m). Switch on for a larger circular boundary.</string>
+    <string name="size_summary_large">Currently Large (2.0 m). Switch off for a smaller circular boundary.</string>
+    <string name="size_unavailable">Boundary size adjustment is unavailable right now.</string>
+    <string name="size_toast_large">Boundary size set to Large (2.0 m)</string>
+    <string name="size_toast_small">Boundary size set to Small (1.5 m)</string>
+    <string name="move_title">Move boundary</string>
+    <string name="move_summary">Change the location of your boundary for virtual environments.</string>
+    <string name="move_unavailable">Enter a tracked room or immersive space to move your boundary.</string>
+    <string name="floor_title">Adjust floor level</string>
+    <string name="floor_summary">Align the floor level in virtual or mixed reality with your physical floor.</string>
+    <string name="reset_title">Reset boundary setup</string>
+    <string name="reset_summary">Run the first-time boundary consent and automatic floor setup again.</string>
+    <string name="reset_toast">Boundary setup reset. Next immersive launch will run New-Boundary OOBE.</string>
+    <string name="status_prefix">Status</string>
+    <string name="write_error_toast">Unable to update system setting</string>
+</resources>
