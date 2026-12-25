@@ -44,6 +44,8 @@ The codebase separates cross-headset reusable Android XR plumbing from VIVE XR E
 
 ## Bring-Your-Own-Inputs Build & Install Workflow
 
+**New here?** Follow the complete step-by-step **[Installation & Stock `.738` Partition Dump Guide](docs/INSTALL.md)** and grab the zero-proprietary Apache-2.0 precompiled indie kit from **[Releases](https://github.com/caratomic/AOSP-XR/releases)**.
+
 Every stage is driven through `experiments/aosp-stage-c-init/aosp_xr_build.py`:
 
 ```bash
@@ -54,15 +56,18 @@ python3 experiments/aosp-stage-c-init/aosp_xr_build.py ota ...
 #    Generates a fresh per-user RSA-4096 AVB keypair and runs SELinux/VINTF/AVB gates
 python3 experiments/aosp-stage-c-init/aosp_xr_build.py partitions --generate-avb-key ...
 
-# 3. Assemble deterministic slot-agnostic Stage-C boot.img from scratch
+# 3. Extract & deterministically patch upstream .965 / 34_r04 files locally alongside the Apache-2.0 indie kit
+python3 experiments/aosp-stage-c-init/aosp_xr_build.py prepare-config ...
+
+# 4. Assemble deterministic slot-agnostic Stage-C boot.img from scratch
 #    Auto-extracts stock .738 first_stage_init + GSI pubkeys directly from --boot-738
 python3 experiments/aosp-stage-c-init/aosp_xr_build.py boot build --guard-abl-xpu-region --authorize-live-gates ...
 
-# 4. Sign boot.img with authenticated delivery/startup props, build top-level vbmeta.img,
+# 5. Sign boot.img with authenticated delivery/startup props, build top-level vbmeta.img,
 #    and verify the full 9-image AVB chain offline
 python3 experiments/aosp-stage-c-init/aosp_xr_build.py sign-kit ...
 
-# 5. Preview flash plan (zero device contact), then flash inactive slot on native USB host
+# 6. Preview flash plan (zero device contact), then flash inactive slot on native USB host
 python3 experiments/aosp-stage-c-init/aosp_xr_build.py install --dry-run ...
 python3 experiments/aosp-stage-c-init/aosp_xr_build.py install --execute --mark-successful ...
 # (Add --format-fresh-userdata explicitly for a destructive first-time clean userdata format)

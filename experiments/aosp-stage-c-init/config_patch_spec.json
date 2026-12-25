@@ -1,0 +1,3200 @@
+{
+  "schema_version": 1,
+  "exact": [
+    {
+      "dest": "adbd-unmodified",
+      "source": "apex_adbd",
+      "source_path": "/bin/adbd",
+      "sha256": "78896c7fb1378b1a60c316e0aa78d5850b6dc3ab7a0c1242e6a0c3a5ac17ef9c",
+      "bytes": 2286560
+    },
+    {
+      "dest": "aosp_teth_bpf/netd_shared/netd.o",
+      "source": "apex_tethering",
+      "source_path": "/etc/bpf/netd_shared/netd.o",
+      "sha256": "9129577d64c7c062c09a872fa7fcdd4d1e4c2d40af20da19f4742d41f03ffd90",
+      "bytes": 43808
+    },
+    {
+      "dest": "aosp_teth_bpf/net_shared/block.o",
+      "source": "apex_tethering",
+      "source_path": "/etc/bpf/net_shared/block.o",
+      "sha256": "8286c3577e466dc9002b7ec07b6e72d26a64c57ddcefb3ef55fa164392ff80ce",
+      "bytes": 6944
+    },
+    {
+      "dest": "aosp_teth_bpf/net_shared/clatd.o",
+      "source": "apex_tethering",
+      "source_path": "/etc/bpf/net_shared/clatd.o",
+      "sha256": "488cedaaf29a5c5b85b663862ec77000e6709e84fea5a13ccc7865ec222b317b",
+      "bytes": 27096
+    },
+    {
+      "dest": "aosp_teth_bpf/net_shared/dscpPolicy.o",
+      "source": "apex_tethering",
+      "source_path": "/etc/bpf/net_shared/dscpPolicy.o",
+      "sha256": "33b731ebaec525df14b357e799c7c048ee63be60fa6481797a625b22450ebffb",
+      "bytes": 15248
+    },
+    {
+      "dest": "aosp_sysext_overlay/XrSystemUiQuickSettingsOverlay.apk",
+      "source": "gxr_system_ext",
+      "source_path": "/overlay/XrSystemUiQuickSettingsOverlay.apk",
+      "sha256": "62638aff26d2b2764fe2879b11b9a1b7b30ae1dae6107ef5c4e90d11a7ac061f",
+      "bytes": 26783
+    },
+    {
+      "dest": "vive_xr_cfg/runtime_policy_config.json",
+      "source": "gxr_product",
+      "source_path": "/etc/xr/runtime_policy_config.json",
+      "sha256": "88e85ce268f8dee9351dfe93de8e75d3b40ba536451b506a7c99b4c0686cfc38",
+      "bytes": 56
+    }
+  ],
+  "byte_patches": [
+    {
+      "dest": "liblambda_ape.so",
+      "source": "vendor_965",
+      "source_path": "/lib64/liblambda_ape.so",
+      "source_sha256": "c85ae5e3cef478a0b91b7c9c399a44f933a67e59e19229e580729f39eace469e",
+      "target_sha256": "3c714d18cda5031f1c08a8cb77d9d0030652b07890fea0f406f8f320c2891f40",
+      "bytes": 11497056,
+      "runs": [
+        {
+          "offset": 4469436,
+          "old": "61e2ff9002e8ffd0f30300aa21d02c",
+          "new": "f30300aa605204914f601994684603"
+        },
+        {
+          "offset": 4469452,
+          "old": "42400391e0031e322b5f199468460391e90300326092",
+          "new": "e903003209fd9f08605204914e6019941f2003d51f20"
+        },
+        {
+          "offset": 4469475,
+          "old": "9109fd9f08",
+          "new": "d560920391"
+        }
+      ]
+    },
+    {
+      "dest": "thermal-engine.cpu-named",
+      "source": "vendor_965",
+      "source_path": "/bin/thermal-engine",
+      "source_sha256": "1e75c3a6bf01ca9a62d4f769a5e6a5a31f06a0086dd9b6411724ce941d0d1bbf",
+      "target_sha256": "a588c5ae52b6aae7ec51ccd68ada946497d967cdd07a69d0c34dbc2772aa1c1e",
+      "bytes": 8892768,
+      "runs": [
+        {
+          "offset": 45509,
+          "old": "737973",
+          "new": "646576"
+        },
+        {
+          "offset": 45513,
+          "old": "636c6173732f746865726d616c2f746865726d616c5f7a6f6e65312f74656d70",
+          "new": "766976655f746865726d616c2f6370752d302d302d7573720000000000000000"
+        },
+        {
+          "offset": 45785,
+          "old": "737973",
+          "new": "646576"
+        },
+        {
+          "offset": 45789,
+          "old": "636c6173732f746865726d616c2f746865726d616c5f7a6f6e65322f74656d70",
+          "new": "766976655f746865726d616c2f6370752d302d312d7573720000000000000000"
+        },
+        {
+          "offset": 46061,
+          "old": "737973",
+          "new": "646576"
+        },
+        {
+          "offset": 46065,
+          "old": "636c6173732f746865726d616c2f746865726d616c5f7a6f6e65332f74656d70",
+          "new": "766976655f746865726d616c2f6370752d302d322d7573720000000000000000"
+        },
+        {
+          "offset": 46337,
+          "old": "737973",
+          "new": "646576"
+        },
+        {
+          "offset": 46341,
+          "old": "636c6173732f746865726d616c2f746865726d616c5f7a6f6e65342f74656d70",
+          "new": "766976655f746865726d616c2f6370752d302d332d7573720000000000000000"
+        },
+        {
+          "offset": 46613,
+          "old": "737973",
+          "new": "646576"
+        },
+        {
+          "offset": 46617,
+          "old": "636c6173732f746865726d616c2f746865726d616c5f7a6f6e65372f74656d70",
+          "new": "766976655f746865726d616c2f6370752d312d302d7573720000000000000000"
+        },
+        {
+          "offset": 46889,
+          "old": "737973",
+          "new": "646576"
+        },
+        {
+          "offset": 46893,
+          "old": "636c6173732f746865726d616c2f746865726d616c5f7a6f6e6531312f74656d70",
+          "new": "766976655f746865726d616c2f6370752d312d342d757372000000000000000000"
+        },
+        {
+          "offset": 47165,
+          "old": "737973",
+          "new": "646576"
+        },
+        {
+          "offset": 47169,
+          "old": "636c6173732f746865726d616c2f746865726d616c5f7a6f6e65382f74656d70",
+          "new": "766976655f746865726d616c2f6370752d312d312d7573720000000000000000"
+        },
+        {
+          "offset": 47441,
+          "old": "737973",
+          "new": "646576"
+        },
+        {
+          "offset": 47445,
+          "old": "636c6173732f746865726d616c2f746865726d616c5f7a6f6e6531322f74656d70",
+          "new": "766976655f746865726d616c2f6370752d312d352d757372000000000000000000"
+        },
+        {
+          "offset": 47717,
+          "old": "737973",
+          "new": "646576"
+        },
+        {
+          "offset": 47721,
+          "old": "636c6173732f746865726d616c2f746865726d616c5f7a6f6e65392f74656d70",
+          "new": "766976655f746865726d616c2f6370752d312d322d7573720000000000000000"
+        },
+        {
+          "offset": 47993,
+          "old": "737973",
+          "new": "646576"
+        },
+        {
+          "offset": 47997,
+          "old": "636c6173732f746865726d616c2f746865726d616c5f7a6f6e6531332f74656d70",
+          "new": "766976655f746865726d616c2f6370752d312d362d757372000000000000000000"
+        },
+        {
+          "offset": 48269,
+          "old": "737973",
+          "new": "646576"
+        },
+        {
+          "offset": 48273,
+          "old": "636c6173732f746865726d616c2f746865726d616c5f7a6f6e6531302f74656d70",
+          "new": "766976655f746865726d616c2f6370752d312d332d757372000000000000000000"
+        },
+        {
+          "offset": 48545,
+          "old": "737973",
+          "new": "646576"
+        },
+        {
+          "offset": 48549,
+          "old": "636c6173732f746865726d616c2f746865726d616c5f7a6f6e6531342f74656d70",
+          "new": "766976655f746865726d616c2f6370752d312d372d757372000000000000000000"
+        }
+      ]
+    },
+    {
+      "dest": "com.qti.chi.override.so",
+      "source": "vendor_965",
+      "source_path": "/lib64/hw/com.qti.chi.override.so",
+      "source_sha256": "6ee174ea5e323bf2078fccb263b85ef668c944e841967f3cce9dce024f3ac559",
+      "target_sha256": "79f255c93d8454af8e709799c28c7154dc7085a6d567fa8be8a00a4203934317",
+      "bytes": 2741904,
+      "runs": [
+        {
+          "offset": 908521,
+          "old": "0a",
+          "new": "0e"
+        },
+        {
+          "offset": 908533,
+          "old": "0a",
+          "new": "0e"
+        }
+      ]
+    },
+    {
+      "dest": "vive_thermal_hal",
+      "source": "vendor_965",
+      "source_path": "/bin/hw/android.hardware.thermal@2.0-service.qti",
+      "source_sha256": "bbdfc97179504e8f82ea7b402284b73aaa8a8881cda5f0f85ea0314c79b1e686",
+      "target_sha256": "69ecd508512f3c065620dba9cc89fbc199f1a3bc0c23bf33b79d478a64695610",
+      "bytes": 202736,
+      "runs": [
+        {
+          "offset": 28044,
+          "old": "736b696e2d6d73",
+          "new": "786f2d74686572"
+        },
+        {
+          "offset": 28053,
+          "old": "746865726d2d757372",
+          "new": "757372000000000000"
+        },
+        {
+          "offset": 47993,
+          "old": "15",
+          "new": "25"
+        },
+        {
+          "offset": 69408,
+          "old": "8904",
+          "new": "0903"
+        },
+        {
+          "offset": 69440,
+          "old": "694e8e",
+          "new": "090080"
+        },
+        {
+          "offset": 69629,
+          "old": "8893",
+          "new": "db9a"
+        },
+        {
+          "offset": 70932,
+          "old": "e1c31091",
+          "new": "0a000014"
+        }
+      ]
+    },
+    {
+      "dest": "android.hardware.health@2.0-impl-2.1-qti.so",
+      "source": "vendor_965",
+      "source_path": "/lib64/hw/android.hardware.health@2.0-impl-2.1-qti.so",
+      "source_sha256": "74a5f7025485dcd19cd57a6c3ab8db916aae5e5ab6020c14d56d4dd83629b362",
+      "target_sha256": "0f5cb73cfb2aa5e476043ad3d4d9ee849907531ee3b5bfdbb0cbf31805b31104",
+      "bytes": 97000,
+      "runs": [
+        {
+          "offset": 74180,
+          "old": "a1ffffb0f303",
+          "new": "086d1c12c882"
+        },
+        {
+          "offset": 74187,
+          "old": "2a210c0191",
+          "new": "b920010035"
+        },
+        {
+          "offset": 74193,
+          "old": "6d1c1280008052c88200",
+          "new": "010032c88200b9c90e40"
+        },
+        {
+          "offset": 74204,
+          "old": "ed",
+          "new": "3f"
+        },
+        {
+          "offset": 74207,
+          "old": "9493",
+          "new": "7180"
+        },
+        {
+          "offset": 74211,
+          "old": "35c88240b90801",
+          "new": "543f1500714000"
+        },
+        {
+          "offset": 74219,
+          "old": "32c882",
+          "new": "54df02"
+        },
+        {
+          "offset": 74223,
+          "old": "b9",
+          "new": "79"
+        }
+      ]
+    },
+    {
+      "dest": "surfaceflinger",
+      "source": "gxr_system",
+      "source_path": "/system/bin/surfaceflinger",
+      "source_sha256": "6d39a4ebb051fe925a62c094102e79faff1676bc3cbc21ff43d01b6f7d008aee",
+      "target_sha256": "751471caad1cb85b92def58f825efc5cb3d5e14b06a332e0c29a6969c20ff686",
+      "bytes": 5788568,
+      "runs": [
+        {
+          "offset": 2172225,
+          "old": "3881",
+          "new": "6c83"
+        }
+      ]
+    },
+    {
+      "dest": "libandroid_runtime_2d.so",
+      "source": "gxr_system",
+      "source_path": "/system/lib64/libandroid_runtime.so",
+      "source_sha256": "89212aab35352ffaa1615b8edc875dd2dd5d664536b071ea27baf1409d2bb4f3",
+      "target_sha256": "cd31b326f118feaafb4a1c9d0517fbcf26f3dc5408a066d9d601d888ef50f37b",
+      "bytes": 4248888,
+      "runs": [
+        {
+          "offset": 2056488,
+          "old": "ff",
+          "new": "c0"
+        },
+        {
+          "offset": 2056490,
+          "old": "01d1",
+          "new": "5fd6"
+        }
+      ]
+    },
+    {
+      "dest": "libopenxr_android.so",
+      "source": "gxr_system",
+      "source_path": "/system/lib64/libopenxr_android.so",
+      "source_sha256": "ad8fea898ad944c632143e75d95350d21c383bedf6cea6dbf421e5095b407862",
+      "target_sha256": "9627ba005d6c8d67ccc29b735a39df088ccffd9395d3b034285dd1529f956037",
+      "bytes": 3340440,
+      "runs": [
+        {
+          "offset": 1920344,
+          "old": "15060036",
+          "new": "1f2003d5"
+        },
+        {
+          "offset": 2113160,
+          "old": "a801",
+          "new": "0d00"
+        },
+        {
+          "offset": 2113163,
+          "old": "b4",
+          "new": "14"
+        },
+        {
+          "offset": 2125528,
+          "old": "8001",
+          "new": "0c00"
+        },
+        {
+          "offset": 2125531,
+          "old": "37",
+          "new": "14"
+        },
+        {
+          "offset": 2210512,
+          "old": "20020036",
+          "new": "1f2003d5"
+        },
+        {
+          "offset": 2218672,
+          "old": "80000036",
+          "new": "1f2003d5"
+        }
+      ]
+    },
+    {
+      "dest": "libcodec2_vndk_ion_sys.so",
+      "source": "gxr_system",
+      "source_path": "/system/lib64/libcodec2_vndk.so",
+      "source_sha256": "f85ed64a11cb9a26846db63a92c796f97261584c0f66b1502050a8824771d6ae",
+      "target_sha256": "612e1f58edf140502a5afbccc0437251b72dd26119500b7502671a2cac1eb706",
+      "bytes": 822040,
+      "runs": [
+        {
+          "offset": 358256,
+          "old": "e303192a",
+          "new": "0340a052"
+        },
+        {
+          "offset": 358440,
+          "old": "e303192a",
+          "new": "0340a052"
+        }
+      ]
+    },
+    {
+      "dest": "skip_bpf.o",
+      "source": "apex_tethering",
+      "source_path": "/etc/bpf/test.o",
+      "source_sha256": "07ad31ff81c22d69c67543bb8965e6e4c9af2ae602261dbe507a5d596f0bce88",
+      "target_sha256": "0f7789a253fa482e3f814a9a7551b284d09c84c5d1301e2b7b6542945239f795",
+      "bytes": 2240,
+      "runs": [
+        {
+          "offset": 588,
+          "old": "020000",
+          "new": "3f420f"
+        }
+      ]
+    }
+  ],
+  "text_patches": [
+    {
+      "dest": "init.qcom.post_boot.sh",
+      "source": "vendor_965",
+      "source_path": "/bin/init.qcom.post_boot.sh",
+      "source_sha256": "1bc9bd1dc862c7d788b7e7416f1704cef4cd069a661c19f21bb865a18ae61354",
+      "target_sha256": "a8777082c93fa4f7ec63d3d5c849bf0a492308ec5d71d48a15d6774a60bc244b",
+      "bytes": 302734,
+      "ops": [
+        {
+          "op": "insert",
+          "i1": 818,
+          "lines": [
+            "    if grep -qs ' /dev/\\.aosp_ram ' /proc/mounts 2>/dev/null \\\n",
+            "       || [ \"$(cat /sys/block/zram0/disksize 2>/dev/null || echo 0)\" != \"0\" ]; then\n",
+            "        echo \"AOSP: zram0 in use by .aosp_ram; skipping zram swap setup\" > /dev/kmsg 2>/dev/null\n",
+            "        return\n",
+            "    fi\n"
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "vive_mixer_paths_vive.xml",
+      "source": "vendor_965",
+      "source_path": "/etc/mixer_paths_vive.xml",
+      "source_sha256": "5dc3e777373df57c97137f28f0085c1de275fe4fe85f29c7163f9208c38960d8",
+      "target_sha256": "c2c035fe35b33026dc1a866ce59e252237807aea2a7b8eafe3de776c515d02fb",
+      "bytes": 126626,
+      "ops": [
+        {
+          "op": "insert",
+          "i1": 3047,
+          "lines": [
+            "        <ctl name=\"WSA_RX0 Digital Volume\" value=\"89\" />\n",
+            "        <ctl name=\"WSA_RX1 Digital Volume\" value=\"89\" />\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 3081,
+          "i2": 3082,
+          "lines": [
+            "        <path name=\"speaker\"/>\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 3237,
+          "i2": 3238,
+          "lines": [
+            "        <path name=\"speaker\" />\n"
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "vive_audio_policy_configuration.xml",
+      "source": "vendor_965",
+      "source_path": "/etc/audio_policy_configuration.xml",
+      "source_sha256": "80204c1a3fa3c0f95e900f125595d7b290c35c4b9f640296fc4313d1a64fead3",
+      "target_sha256": "12a2953b6a9195bca50a898a52a8b5ca8a4603290844b6ee9c96a6672bed21ed",
+      "bytes": 16232,
+      "ops": [
+        {
+          "op": "delete",
+          "i1": 52,
+          "i2": 53
+        },
+        {
+          "op": "delete",
+          "i1": 98,
+          "i2": 103
+        },
+        {
+          "op": "delete",
+          "i1": 136,
+          "i2": 138
+        },
+        {
+          "op": "delete",
+          "i1": 184,
+          "i2": 186
+        },
+        {
+          "op": "replace",
+          "i1": 187,
+          "i2": 188,
+          "lines": [
+            "                       sources=\"primary output,raw,deep_buffer,compressed_offload,mmap_no_irq_out\"/>\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 189,
+          "i2": 190,
+          "lines": [
+            "                       sources=\"primary output,raw,deep_buffer,compressed_offload,mmap_no_irq_out\"/>\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 191,
+          "i2": 192,
+          "lines": [
+            "                       sources=\"primary output,raw,deep_buffer\"/>\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 193,
+          "i2": 194,
+          "lines": [
+            "                       sources=\"primary output,raw,deep_buffer\"/>\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 195,
+          "i2": 196,
+          "lines": [
+            "                       sources=\"primary output,raw,deep_buffer\"/>\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 197,
+          "i2": 198,
+          "lines": [
+            "                       sources=\"primary output,raw,deep_buffer,compressed_offload,hifi_playback,mmap_no_irq_out\"/>\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 199,
+          "i2": 200,
+          "lines": [
+            "                       sources=\"primary output,raw,deep_buffer,compressed_offload,hifi_playback,mmap_no_irq_out\"/>\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 214,
+          "i2": 215,
+          "lines": [
+            "                       sources=\"primary output,deep_buffer,compressed_offload\"/>\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 216,
+          "i2": 217,
+          "lines": [
+            "                       sources=\"primary output,deep_buffer,compressed_offload\"/>\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 218,
+          "i2": 219,
+          "lines": [
+            "                       sources=\"primary output,deep_buffer,compressed_offload\"/>\n"
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "vendor_property_contexts",
+      "source": "vendor_965",
+      "source_path": "/etc/selinux/vendor_property_contexts",
+      "source_sha256": "02a018797e14f06cce7d0f28b45e58bd2585dfb9d1fddc8f23ac6a69a06f2dd6",
+      "target_sha256": "67b243ce4082f6e3c9b804082bdc87126e77dfd983b6ea6a318bad5a1c2ce019",
+      "bytes": 18706,
+      "ops": [
+        {
+          "op": "replace",
+          "i1": 7,
+          "i2": 8,
+          "lines": [
+            "camera.                     u:object_r:vendor_camera_prop:s0\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 14,
+          "i2": 15,
+          "lines": [
+            "persist.camera.             u:object_r:vendor_camera_prop:s0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "vendor_build.prop",
+      "source": "vendor_965",
+      "source_path": "/build.prop",
+      "source_sha256": "a16f518dc43314c42c9ba709515a9b3704a79dba8e318ed8552dcd4beb963f50",
+      "target_sha256": "7ba5b0c15227234436b114f8d9e58149203ebc1e594a8e97fca76b0184e93464",
+      "bytes": 8657,
+      "ops": [
+        {
+          "op": "replace",
+          "i1": 2,
+          "i2": 6,
+          "lines": [
+            "ro.product.first_api_level=29\n",
+            "ro.vendor.build.security_patch=2023-02-05\n",
+            "ro.vendor.product.cpu.abilist=arm64-v8a\n",
+            "ro.vendor.product.cpu.abilist32=\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 10,
+          "i2": 11
+        },
+        {
+          "op": "replace",
+          "i1": 13,
+          "i2": 17,
+          "lines": [
+            "ro.vendor.build.date=Wed Dec  4 20:07:32 CST 2024\n",
+            "ro.vendor.build.date.utc=1733314052\n",
+            "ro.vendor.build.fingerprint=HTC/kona/kona:10/QKQ1.210528.001/8513:user/release-keys\n",
+            "ro.vendor.build.id=QKQ1.210528.001\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 19,
+          "i2": 23,
+          "lines": [
+            "ro.vendor.build.version.incremental=8513\n",
+            "ro.vendor.build.version.release=10\n",
+            "ro.vendor.build.version.sdk=29\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 32,
+          "i2": 35,
+          "lines": [
+            "ro.bootimage.build.date=Wed Dec 4 20:07:32 CST 2024\n",
+            "ro.bootimage.build.date.utc=1733314052\n",
+            "ro.bootimage.build.fingerprint=HTC/kona/kona:10/QKQ1.210528.001/8513:user/release-keys\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 38,
+          "i2": 42,
+          "lines": [
+            "persist.wavevr.init.demand_launcher=com.htc.vrs.launcher\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 50,
+          "lines": [
+            "ro.hardware.vulkan=adreno\n",
+            "ro.hardware.egl=adreno\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 51,
+          "i2": 52
+        },
+        {
+          "op": "replace",
+          "i1": 60,
+          "i2": 61,
+          "lines": [
+            "# ro.frp.pst omitted for RAM-only physical UFS isolation\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 64,
+          "i2": 68
+        },
+        {
+          "op": "replace",
+          "i1": 70,
+          "i2": 72,
+          "lines": [
+            "af.fast_track_multiplier=1\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 88,
+          "lines": [
+            "audio.offload.video=true\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 89,
+          "lines": [
+            "audio.deep_buffer.media=true\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 107,
+          "i2": 108
+        },
+        {
+          "op": "insert",
+          "i1": 109,
+          "lines": [
+            "ro.af.client_heap_size_kbyte=7168\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 115,
+          "i2": 116,
+          "lines": [
+            "aaudio.mmap_policy=2\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 121,
+          "i2": 122
+        },
+        {
+          "op": "insert",
+          "i1": 167,
+          "lines": [
+            "ro.netflix.bsp_rev=Q8250-19134-1\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 168,
+          "lines": [
+            "drm.service.enabled=true\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 169,
+          "i2": 173,
+          "lines": [
+            "ro.vendor.extension_library=libqti-perfd-client.so\n",
+            "ro.gfx.driver.1=com.qualcomm.qti.gpudrivers.sm8250.api29\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 174,
+          "i2": 175
+        },
+        {
+          "op": "delete",
+          "i1": 181,
+          "i2": 186
+        },
+        {
+          "op": "replace",
+          "i1": 188,
+          "i2": 189,
+          "lines": [
+            "persist.sys.sf.color_mode=0\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 192,
+          "i2": 193
+        },
+        {
+          "op": "insert",
+          "i1": 202,
+          "lines": [
+            "vendor.display.force_fps_to_default=1\n",
+            "debug.sf.perf_fps_early_phase_offset_ns=0\n",
+            "debug.sf.perf_fps_early_gl_phase_offset_ns=0\n",
+            "debug.sf.perf_fps_late_sf_phase_offset_ns=0\n",
+            "debug.sf.perf_fps_early_app_phase_offset_ns=0\n",
+            "debug.sf.perf_fps_early_gl_app_phase_offset_ns=0\n",
+            "debug.sf.perf_fps_late_app_phase_offset_ns=0\n",
+            "debug.sf.high_fps_early_phase_offset_ns=0\n",
+            "debug.sf.high_fps_early_gl_phase_offset_ns=0\n",
+            "debug.sf.high_fps_late_sf_phase_offset_ns=0\n",
+            "debug.sf.high_fps_early_app_phase_offset_ns=0\n",
+            "debug.sf.high_fps_early_gl_app_phase_offset_ns=0\n",
+            "debug.sf.high_fps_late_app_phase_offset_ns=0\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 204,
+          "i2": 211,
+          "lines": [
+            "debug.sf.early_phase_offset_ns=500000\n",
+            "debug.sf.early_app_phase_offset_ns=500000\n",
+            "debug.sf.early_gl_phase_offset_ns=3000000\n",
+            "debug.sf.early_gl_app_phase_offset_ns=15000000\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 212,
+          "i2": 213
+        },
+        {
+          "op": "delete",
+          "i1": 214,
+          "i2": 215
+        },
+        {
+          "op": "replace",
+          "i1": 217,
+          "i2": 222,
+          "lines": [
+            "ro.crypto.allow_encrypt_override=true\n",
+            "persist.vendor.radio.apm_sim_not_pwdn=1\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 224,
+          "lines": [
+            "rild.libpath=/vendor/lib64/libril-qc-hal-qmi.so\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 225,
+          "i2": 226
+        },
+        {
+          "op": "replace",
+          "i1": 227,
+          "i2": 229,
+          "lines": [
+            "persist.vendor.radio.rat_on=combine\n",
+            "debug.stagefright.omx_default_rank.sw-audio=1\n"
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "vendor_default.prop",
+      "source": "vendor_965",
+      "source_path": "/default.prop",
+      "source_sha256": "24f811a275a010379eead8f50e996d16da21db50254cd93432707f9ed56e80d6",
+      "target_sha256": "6595b7aa92fd7834c3a9e257831cf34033d674b8a112a204cee942a199ba577d",
+      "bytes": 803,
+      "ops": [
+        {
+          "op": "replace",
+          "i1": 3,
+          "i2": 4,
+          "lines": [
+            "ro.vndk.version=29\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 6,
+          "i2": 7,
+          "lines": [
+            "ro.zygote=zygote64\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 9,
+          "i2": 15,
+          "lines": [
+            "ro.surface_flinger.has_wide_color_display=false\n",
+            "ro.surface_flinger.has_HDR_display=false\n",
+            "ro.surface_flinger.use_color_management=false\n",
+            "ro.surface_flinger.protected_contents=false\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 16,
+          "i2": 17,
+          "lines": [
+            "ro.bionic.cpu_variant=kryo300\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 18,
+          "i2": 19,
+          "lines": [
+            "ro.bionic.2nd_cpu_variant=cortex-a75\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 20,
+          "i2": 21,
+          "lines": [
+            "dalvik.vm.isa.arm64.variant=kryo300\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 22,
+          "i2": 23,
+          "lines": [
+            "dalvik.vm.isa.arm.variant=cortex-a75\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 25,
+          "lines": [
+            "# AOSP-XR adbd-v12: set ro.apex.updatable=true in vendor/default.prop (vendor_init -> exported_default_prop)\n",
+            "ro.apex.updatable=true\n"
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "odm_build.prop",
+      "source": "odm_965",
+      "source_path": "/etc/build.prop",
+      "source_sha256": "32f9942d930cfde03d335875b148edc486b0c4ea29bc9ecdfd8a6324766f6a9b",
+      "target_sha256": "8cffce2916ab0bec580c72c5024e31f5e9039494e6e16f13df74c9395838854a",
+      "bytes": 784,
+      "ops": [
+        {
+          "op": "replace",
+          "i1": 1,
+          "i2": 3,
+          "lines": [
+            "ro.odm.product.cpu.abilist=arm64-v8a\n",
+            "ro.odm.product.cpu.abilist32=\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 6,
+          "i2": 10,
+          "lines": [
+            "ro.odm.build.date=Wed Dec  4 20:07:32 CST 2024\n",
+            "ro.odm.build.date.utc=1733314052\n",
+            "ro.odm.build.fingerprint=HTC/kona/kona:10/QKQ1.210528.001/8513:user/release-keys\n",
+            "ro.odm.build.id=QKQ1.210528.001\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 12,
+          "i2": 16,
+          "lines": [
+            "ro.odm.build.version.incremental=8513\n",
+            "ro.odm.build.version.release=10\n",
+            "ro.odm.build.version.sdk=29\n"
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "task_profiles.json",
+      "source": "gxr_system",
+      "source_path": "/system/etc/task_profiles.json",
+      "source_sha256": "dbf897a99f74b54bccad0a4c16b9504a449bbc4e4f2fe30bf9b3c3f67d9ecdc3",
+      "target_sha256": "1723301eb5b0c69e4cd5e9915f7c485497b2c9b0f125e5d8fad9ae9689e94706",
+      "bytes": 27965,
+      "ops": [
+        {
+          "op": "delete",
+          "i1": 80,
+          "i2": 81
+        },
+        {
+          "op": "replace",
+          "i1": 87,
+          "i2": 89,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 90,
+          "lines": [
+            "            \"Path\": \"background\"\n",
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 100,
+          "i2": 102,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 104,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"background\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 113,
+          "i2": 115,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 126,
+          "i2": 128,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 139,
+          "i2": 141,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 143,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 152,
+          "i2": 154,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 156,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 165,
+          "i2": 167,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 169,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"foreground\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 178,
+          "i2": 180,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 182,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"foreground\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 191,
+          "i2": 193,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 195,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"top-app\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 204,
+          "i2": 206,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 208,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"top-app\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 217,
+          "i2": 219,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 221,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"background\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 230,
+          "i2": 232,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 234,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"top-app\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 243,
+          "i2": 245,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 247,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"background\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 256,
+          "i2": 258,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 259,
+          "lines": [
+            "            \"Path\": \"rt\"\n",
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 269,
+          "i2": 271,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 273,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"foreground\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 282,
+          "i2": 284,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 286,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"foreground\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 295,
+          "i2": 297,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 299,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"top-app\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 308,
+          "i2": 310,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 312,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"background\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 321,
+          "i2": 323,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 325,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"top-app\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 334,
+          "i2": 336,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 338,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"top-app\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 347,
+          "i2": 349,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 351,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"top-app\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 360,
+          "i2": 362,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 364,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"top-app\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 373,
+          "i2": 375,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 377,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"background\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 383,
+          "i2": 384,
+          "lines": [
+            "      \"Actions\": [\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 385,
+          "i2": 388,
+          "lines": [
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 389,
+          "i2": 390,
+          "lines": [
+            "            \"Path\": \"foreground\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 399,
+          "i2": 401,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 412,
+          "i2": 414,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 416,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"background\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 425,
+          "i2": 427,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 429,
+          "lines": [
+            "          }\n",
+            "        },\n",
+            "        {\n",
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n",
+            "            \"Controller\": \"schedtune\",\n",
+            "            \"Path\": \"foreground\"\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 438,
+          "i2": 440,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 451,
+          "i2": 453,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 459,
+          "i2": 460
+        },
+        {
+          "op": "replace",
+          "i1": 465,
+          "i2": 467,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 478,
+          "i2": 480,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 491,
+          "i2": 493,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 504,
+          "i2": 506,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 517,
+          "i2": 519,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 530,
+          "i2": 532,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 543,
+          "i2": 545,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 551,
+          "i2": 552
+        },
+        {
+          "op": "replace",
+          "i1": 557,
+          "i2": 559,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 570,
+          "i2": 572,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 583,
+          "i2": 585,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 596,
+          "i2": 598,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 609,
+          "i2": 611,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 622,
+          "i2": 624,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 635,
+          "i2": 637,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 648,
+          "i2": 650,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 661,
+          "i2": 663,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 674,
+          "i2": 676,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 687,
+          "i2": 689,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 700,
+          "i2": 702,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 708,
+          "i2": 709
+        },
+        {
+          "op": "replace",
+          "i1": 714,
+          "i2": 716,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 727,
+          "i2": 729,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 740,
+          "i2": 742,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 753,
+          "i2": 755,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 766,
+          "i2": 768,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 779,
+          "i2": 781,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 792,
+          "i2": 794,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 805,
+          "i2": 807,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 818,
+          "i2": 820,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 831,
+          "i2": 833,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 841,
+          "i2": 842,
+          "lines": [
+            "      \"Actions\": [\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 843,
+          "i2": 846,
+          "lines": [
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 852,
+          "i2": 853
+        },
+        {
+          "op": "replace",
+          "i1": 855,
+          "i2": 856,
+          "lines": [
+            "      \"Actions\": [\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 857,
+          "i2": 860,
+          "lines": [
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 868,
+          "i2": 869,
+          "lines": [
+            "      \"Actions\": [\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 870,
+          "i2": 873,
+          "lines": [
+            "          \"Name\": \"JoinCgroup\",\n",
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 879,
+          "i2": 880
+        },
+        {
+          "op": "replace",
+          "i1": 885,
+          "i2": 887,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 898,
+          "i2": 900,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 911,
+          "i2": 913,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 924,
+          "i2": 926,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 932,
+          "i2": 933
+        },
+        {
+          "op": "replace",
+          "i1": 938,
+          "i2": 940,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 950,
+          "i2": 952,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 957,
+          "i2": 958
+        },
+        {
+          "op": "replace",
+          "i1": 963,
+          "i2": 965,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 976,
+          "i2": 978,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 984,
+          "i2": 985
+        },
+        {
+          "op": "replace",
+          "i1": 990,
+          "i2": 992,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1003,
+          "i2": 1005,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 1011,
+          "i2": 1012
+        },
+        {
+          "op": "replace",
+          "i1": 1017,
+          "i2": 1019,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1025,
+          "i2": 1027,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 1029,
+          "i2": 1030
+        },
+        {
+          "op": "replace",
+          "i1": 1039,
+          "i2": 1041,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1047,
+          "i2": 1049,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1060,
+          "i2": 1062,
+          "lines": [
+            "          \"Params\": {\n"
+          ]
+        },
+        {
+          "op": "delete",
+          "i1": 1069,
+          "i2": 1070
+        },
+        {
+          "op": "replace",
+          "i1": 1073,
+          "i2": 1074,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1077,
+          "i2": 1078,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"HighEnergySaving\",\n",
+            "        \"LowIoPriority\",\n",
+            "        \"TimerSlackHigh\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1081,
+          "i2": 1082,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"HighPerformance\",\n",
+            "        \"HighIoPriority\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1085,
+          "i2": 1086,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"AppsHighEnergySaving\",\n",
+            "        \"LowIoPriority\",\n",
+            "        \"TimerSlackHigh\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1089,
+          "i2": 1090,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"AppsHighPerformance\",\n",
+            "        \"HighIoPriority\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1093,
+          "i2": 1094,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"MaxPerformance\",\n",
+            "        \"MaxIoPriority\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1097,
+          "i2": 1098,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"ServicePerformance\",\n",
+            "        \"LowIoPriority\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1101,
+          "i2": 1102,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"HighPerformance\",\n",
+            "        \"ProcessCapacityHigh\",\n",
+            "        \"LowIoPriority\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1105,
+          "i2": 1106,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"RealtimePerformance\",\n",
+            "        \"MaxIoPriority\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1109,
+          "i2": 1110,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1113,
+          "i2": 1114,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"HighEnergySaving\",\n",
+            "        \"ProcessCapacityLow\",\n",
+            "        \"LowIoPriority\",\n",
+            "        \"TimerSlackHigh\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1117,
+          "i2": 1118,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"HighPerformance\",\n",
+            "        \"ProcessCapacityHigh\",\n",
+            "        \"HighIoPriority\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1121,
+          "i2": 1122,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"AppsHighEnergySaving\",\n",
+            "        \"ProcessCapacityAppsLow\",\n",
+            "        \"LowIoPriority\",\n",
+            "        \"TimerSlackHigh\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1125,
+          "i2": 1126,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"AppsHighPerformance\",\n",
+            "        \"ProcessCapacityAppsHigh\",\n",
+            "        \"HighIoPriority\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1129,
+          "i2": 1130,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"MaxPerformance\",\n",
+            "        \"ProcessCapacityMax\",\n",
+            "        \"MaxIoPriority\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1133,
+          "i2": 1134,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"AppsMaxPerformanceLatencySensitive\",\n",
+            "        \"ProcessCapacityAppsMaxLatencySensitive\",\n",
+            "        \"MaxIoPriority\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1137,
+          "i2": 1138,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"MaxPerformance\",\n",
+            "        \"ProcessCapacityMax\",\n",
+            "        \"MaxIoPriority\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1141,
+          "i2": 1142,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"AppsMaxPerformanceBackground\",\n",
+            "        \"ProcessCapacityAppsMaxBackground\",\n",
+            "        \"MaxIoPriority\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1145,
+          "i2": 1146,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"AppsHighPerformanceLatencySensitive\",\n",
+            "        \"ProcessCapacityAppsHighLatencySensitive\",\n",
+            "        \"HighIoPriority\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1149,
+          "i2": 1150,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"AppsHighPerformance\",\n",
+            "        \"ProcessCapacityAppsHigh\",\n",
+            "        \"HighIoPriority\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1153,
+          "i2": 1154,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"AppsHighPerformanceBackground\",\n",
+            "        \"ProcessCapacityAppsHighBackground\",\n",
+            "        \"HighIoPriority\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1157,
+          "i2": 1158,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"SysuiBgPerformance\",\n",
+            "        \"SysuiBgCapacity\",\n",
+            "        \"LowIoPriority\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1161,
+          "i2": 1162,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"SysuiFgPerformance\",\n",
+            "        \"SysuiFgCapacity\",\n",
+            "        \"HighIoPriority\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1165,
+          "i2": 1166,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"ServiceCapacityLow\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1169,
+          "i2": 1170,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"ServiceCapacityRestricted\",\n",
+            "        \"TimerSlackNormal\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1173,
+          "i2": 1174,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"Dex2oatPerformance\",\n",
+            "        \"LowIoPriority\",\n",
+            "        \"TimerSlackHigh\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1177,
+          "i2": 1178,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"Dex2OatBootComplete\"\n",
+            "      ]\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 1181,
+          "i2": 1182,
+          "lines": [
+            "      \"Profiles\": [\n",
+            "        \"ServiceCapacityLow\",\n",
+            "        \"LowIoPriority\",\n",
+            "        \"HighEnergySaving\"\n",
+            "      ]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "system_build.prop",
+      "source": "gxr_system",
+      "source_path": "/system/build.prop",
+      "source_sha256": "d8d1a6f48aef0bb83c579937791223bc5209b81c63ee7212d652455856a510d6",
+      "target_sha256": "36868ca340b9205824b18364775d1b2b7d3e23d311923c4dd7bfb3e218b5d798",
+      "bytes": 5072,
+      "ops": [
+        {
+          "op": "insert",
+          "i1": 0,
+          "lines": [
+            "ro.apex.updatable=true\n",
+            "ro.adb.secure=1\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 4,
+          "i2": 9,
+          "lines": [
+            "ro.product.system.brand=HTC\n",
+            "ro.product.system.device=kona\n",
+            "ro.product.system.manufacturer=HTC\n",
+            "ro.product.system.model=VIVE XR Elite\n",
+            "ro.product.system.name=kona\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 55,
+          "i2": 56,
+          "lines": [
+            "ro.build.product=kona\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 124,
+          "lines": [
+            "# AOSP-XR adbd-v1: enable APEX activation\n",
+            "ro.apex.updatable=true\n",
+            "# AOSP-XR adbd-v8: enforce authenticated ADB before GSI system_ext overrides it\n",
+            "ro.adb.secure=1\n",
+            "dalvik.vm.dex2oat64.enabled=true\n"
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "system_ext_build.prop",
+      "source": "gxr_system_ext",
+      "source_path": "/etc/build.prop",
+      "source_sha256": "242d098489c00367256916d74d26c7735e4e2c73b70ffca8b86611016505c8b8",
+      "target_sha256": "57cbea9fdb92c35d93be6027193bf22f9b7a165ecad4219ff84765c7f8b05c5a",
+      "bytes": 2586,
+      "ops": [
+        {
+          "op": "replace",
+          "i1": 4,
+          "i2": 9,
+          "lines": [
+            "ro.product.system_ext.brand=HTC\n",
+            "ro.product.system_ext.device=kona\n",
+            "ro.product.system_ext.manufacturer=HTC\n",
+            "ro.product.system_ext.model=VIVE XR Elite\n",
+            "ro.product.system_ext.name=kona\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 28,
+          "i2": 29,
+          "lines": [
+            "ro.adb.secure=1\n"
+          ]
+        },
+        {
+          "op": "insert",
+          "i1": 55,
+          "lines": [
+            "xr.disable_xr=true\n"
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "product_build.prop",
+      "source": "gxr_product",
+      "source_path": "/etc/build.prop",
+      "source_sha256": "2d07071ac187525f587497dbef75e908aaaa0f9f98a4d00017c33fdc7c88bdfe",
+      "target_sha256": "14e7da53f3fe486f57df1633603bd8bd04bcf2471e79235373b56b2641b36ecb",
+      "bytes": 3117,
+      "ops": [
+        {
+          "op": "replace",
+          "i1": 4,
+          "i2": 9,
+          "lines": [
+            "ro.product.product.brand=HTC\n",
+            "ro.product.product.device=kona\n",
+            "ro.product.product.manufacturer=HTC\n",
+            "ro.product.product.model=VIVE XR Elite\n",
+            "ro.product.product.name=kona\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 62,
+          "i2": 63,
+          "lines": [
+            "ro.build.characteristics=HMD,nosdcard,device\n"
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "public.libraries.txt",
+      "source": "gxr_system",
+      "source_path": "/system/etc/public.libraries.txt",
+      "source_sha256": "3126bbd3c0df47b3d238558cd417bb56f93a5ddb1e88b0cbc49882bc49dda1f7",
+      "target_sha256": "5fe894c21cd09d6679e758ca8729792e78ef9e5c5605f9efbb6a2591e6bac8d3",
+      "bytes": 609,
+      "ops": [
+        {
+          "op": "insert",
+          "i1": 32,
+          "lines": [
+            "libopenxr.google.so nopreload\n"
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "cgroups.json",
+      "source": "gxr_system",
+      "source_path": "/system/etc/cgroups.json",
+      "source_sha256": "fa66bdef82590c22f473d9c4188ff18870c4c8d6c25e2dc2c9fbe7f6c458fcab",
+      "target_sha256": "b53b10ab6cf91fcb9b1d652ced76ce268ee1f2ec6545535529f330e312250190",
+      "bytes": 994,
+      "ops": [
+        {
+          "op": "insert",
+          "i1": 30,
+          "lines": [
+            "    },\n",
+            "    {\n",
+            "      \"Controller\": \"schedtune\",\n",
+            "      \"Path\": \"/dev/stune\",\n",
+            "      \"Mode\": \"0755\",\n",
+            "      \"UID\": \"system\",\n",
+            "      \"GID\": \"system\",\n",
+            "      \"Optional\": true\n"
+          ]
+        },
+        {
+          "op": "replace",
+          "i1": 40,
+          "i2": 41,
+          "lines": [
+            "        \"Path\": \".\",\n",
+            "        \"Optional\": true\n"
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "vive_xr_cfg/device_config.json",
+      "source": "gxr_product",
+      "source_path": "/etc/xr/device_config.json",
+      "source_sha256": "475d3529fe6e23945e77a89b7738612dbd6c94fe211097f5ffc61c52a58fcddb",
+      "target_sha256": "0aeda96af9ce008f490f2bbc17c1cc36e4d5c4f969ad6a8936005ee823c469dd",
+      "bytes": 1569,
+      "ops": [
+        {
+          "op": "replace",
+          "i1": 1,
+          "i2": 22,
+          "lines": [
+            "  \"cpm\": {\n",
+            "    \"is_binocular\": true,\n",
+            "    \"nominal_ipd_mm\": 57.0\n",
+            "  },\n",
+            "  \"compositor\": {\n",
+            "    \"left_fov\": [0.850995, 0.645136, 0.748739, 0.765133],\n",
+            "    \"right_fov\": [0.638539, 0.873053, 0.759737, 0.783365],\n",
+            "    \"red_distortion_coefficients\": [0.711027, 0.0, 0.318383, 0.0, -0.021754, 0.0, 0.0, 0.0, 0.0],\n",
+            "    \"green_distortion_coefficients\": [0.714073, 0.0, 0.325284, 0.0, -0.024952, 0.0, 0.0, 0.0, 0.0],\n",
+            "    \"blue_distortion_coefficients\": [0.715439, 0.0, 0.346216, 0.0, -0.034214, 0.0, 0.0, 0.0, 0.0],\n",
+            "    \"distortion_mesh_resolution_x\": 64,\n",
+            "    \"distortion_mesh_resolution_y\": 64,\n",
+            "    \"chromatic_aberration_correction\": true,\n",
+            "    \"compositor_width\": 3840,\n",
+            "    \"compositor_height\": 1920,\n",
+            "    \"recommended_application_width\": 2880,\n",
+            "    \"recommended_application_height\": 1440,\n",
+            "    \"max_application_width\": 2880,\n",
+            "    \"max_application_height\": 1440,\n",
+            "    \"default_capture_width\": 1920,\n",
+            "    \"default_capture_height\": 1920,\n",
+            "    \"passthrough_full_width\": 960,\n",
+            "    \"passthrough_full_height\": 720,\n",
+            "    \"passthrough_crop_width\": 960,\n",
+            "    \"passthrough_crop_height\": 720,\n",
+            "    \"high_priority\": true,\n",
+            "    \"protected_context\": false,\n",
+            "    \"fragment_density_map\": false,\n",
+            "    \"fragment_shading_rate\": false,\n",
+            "    \"spatial_reprojection\": false,\n",
+            "    \"command_caching\": true,\n",
+            "    \"cubic_filtering\": true,\n",
+            "    \"lazy_depth_buffer\": true,\n",
+            "    \"local_tone_mapping\": false,\n",
+            "    \"tiled_rendering\": false,\n",
+            "    \"output_foveation\": false,\n",
+            "    \"subsampled_textures\": false,\n",
+            "    \"application_resolution_scale\": 1.0,\n",
+            "    \"recommended_to_max_scale\": 1.0,\n",
+            "    \"spatial_reprojection_scale_factor\": 8\n",
+            "  }\n"
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "xr_device_config.json",
+      "source": "gxr_product",
+      "source_path": "/etc/xr/device_config.json",
+      "source_sha256": "475d3529fe6e23945e77a89b7738612dbd6c94fe211097f5ffc61c52a58fcddb",
+      "target_sha256": "0aeda96af9ce008f490f2bbc17c1cc36e4d5c4f969ad6a8936005ee823c469dd",
+      "bytes": 1569,
+      "ops": [
+        {
+          "op": "replace",
+          "i1": 1,
+          "i2": 22,
+          "lines": [
+            "  \"cpm\": {\n",
+            "    \"is_binocular\": true,\n",
+            "    \"nominal_ipd_mm\": 57.0\n",
+            "  },\n",
+            "  \"compositor\": {\n",
+            "    \"left_fov\": [0.850995, 0.645136, 0.748739, 0.765133],\n",
+            "    \"right_fov\": [0.638539, 0.873053, 0.759737, 0.783365],\n",
+            "    \"red_distortion_coefficients\": [0.711027, 0.0, 0.318383, 0.0, -0.021754, 0.0, 0.0, 0.0, 0.0],\n",
+            "    \"green_distortion_coefficients\": [0.714073, 0.0, 0.325284, 0.0, -0.024952, 0.0, 0.0, 0.0, 0.0],\n",
+            "    \"blue_distortion_coefficients\": [0.715439, 0.0, 0.346216, 0.0, -0.034214, 0.0, 0.0, 0.0, 0.0],\n",
+            "    \"distortion_mesh_resolution_x\": 64,\n",
+            "    \"distortion_mesh_resolution_y\": 64,\n",
+            "    \"chromatic_aberration_correction\": true,\n",
+            "    \"compositor_width\": 3840,\n",
+            "    \"compositor_height\": 1920,\n",
+            "    \"recommended_application_width\": 2880,\n",
+            "    \"recommended_application_height\": 1440,\n",
+            "    \"max_application_width\": 2880,\n",
+            "    \"max_application_height\": 1440,\n",
+            "    \"default_capture_width\": 1920,\n",
+            "    \"default_capture_height\": 1920,\n",
+            "    \"passthrough_full_width\": 960,\n",
+            "    \"passthrough_full_height\": 720,\n",
+            "    \"passthrough_crop_width\": 960,\n",
+            "    \"passthrough_crop_height\": 720,\n",
+            "    \"high_priority\": true,\n",
+            "    \"protected_context\": false,\n",
+            "    \"fragment_density_map\": false,\n",
+            "    \"fragment_shading_rate\": false,\n",
+            "    \"spatial_reprojection\": false,\n",
+            "    \"command_caching\": true,\n",
+            "    \"cubic_filtering\": true,\n",
+            "    \"lazy_depth_buffer\": true,\n",
+            "    \"local_tone_mapping\": false,\n",
+            "    \"tiled_rendering\": false,\n",
+            "    \"output_foveation\": false,\n",
+            "    \"subsampled_textures\": false,\n",
+            "    \"application_resolution_scale\": 1.0,\n",
+            "    \"recommended_to_max_scale\": 1.0,\n",
+            "    \"spatial_reprojection_scale_factor\": 8\n",
+            "  }\n"
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "vive_xr_cfg/input_config.json",
+      "source": "gxr_product",
+      "source_path": "/etc/xr/input_config.json",
+      "source_sha256": "816eb784b76741becb2d87140662fb01a529aba87d85e96bcfa6f08086cc10a4",
+      "target_sha256": "9af28acfe7ee771f56c5c8f15421b88cec38c083875b8a3acd68748865667765",
+      "bytes": 75,
+      "ops": [
+        {
+          "op": "insert",
+          "i1": 2,
+          "lines": [
+            "    {\n",
+            "      \"device\": \"vive_controllers.json\"\n",
+            "    }\n"
+          ]
+        }
+      ]
+    }
+  ],
+  "manifest_template": {
+    "schema_version": 1,
+    "volume_label": "aosp_persist_cfg",
+    "size_mib": 42,
+    "inodes": 6144,
+    "root": {
+      "mode": "040755",
+      "uid": 0,
+      "gid": 0,
+      "selinux": "u:object_r:system_file:s0"
+    },
+    "dirs": [
+      {
+        "path": "/aosp_sysext_init",
+        "mode": "040755",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      {
+        "path": "/aosp_sysext_overlay",
+        "mode": "040755",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      {
+        "path": "/aosp_sysext_overlay/config",
+        "mode": "040755",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      {
+        "path": "/aosp_teth_bpf",
+        "mode": "040755",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      {
+        "path": "/aosp_teth_bpf/net_shared",
+        "mode": "040755",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      {
+        "path": "/aosp_teth_bpf/netd_shared",
+        "mode": "040755",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      {
+        "path": "/empty_apex",
+        "mode": "040755",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      {
+        "path": "/vive_boundary_privapp",
+        "mode": "040755",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      {
+        "path": "/vive_displayconfig",
+        "mode": "040755",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      {
+        "path": "/vive_opx_etc",
+        "mode": "040755",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_configs_file:s0"
+      },
+      {
+        "path": "/vive_xr_cfg",
+        "mode": "040755",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      }
+    ],
+    "file_attrs": {
+      "adbd-unmodified": {
+        "mode": "0100755",
+        "uid": 0,
+        "gid": 2000,
+        "selinux": "u:object_r:adbd_exec:s0"
+      },
+      "android.hardware.health@2.0-impl-2.1-qti.so": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_file:s0"
+      },
+      "aosp_camera_provider": {
+        "mode": "0100755",
+        "uid": 0,
+        "gid": 2000,
+        "selinux": "u:object_r:hal_camera_default_exec:s0"
+      },
+      "aosp_soft_gatekeeper": {
+        "mode": "0100755",
+        "uid": 0,
+        "gid": 2000,
+        "selinux": "u:object_r:hal_gatekeeper_default_exec:s0"
+      },
+      "aosp_sysext_init/init.gsi.rc": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "aosp_sysext_overlay/AospXrDonDoffOverlay.apk": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "aosp_sysext_overlay/ViveXrQuickSettingsOverlay.apk": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "aosp_sysext_overlay/XrSystemUiQuickSettingsOverlay.apk": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "aosp_sysext_overlay/config/config.xml": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "aosp_teth_bpf/net_shared/block.o": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "aosp_teth_bpf/net_shared/clatd.o": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "aosp_teth_bpf/net_shared/dscpPolicy.o": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "aosp_teth_bpf/netd_shared/netd.o": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "audio_hal_64": {
+        "mode": "0100755",
+        "uid": 0,
+        "gid": 2000,
+        "selinux": "u:object_r:hal_audio_default_exec:s0"
+      },
+      "cgroups.json": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:cgroup_desc_file:s0"
+      },
+      "com.qti.chi.override.so": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_file:s0"
+      },
+      "display_boot_mode": {
+        "mode": "0100755",
+        "uid": 0,
+        "gid": 2000,
+        "selinux": "u:object_r:shell_exec:s0"
+      },
+      "empty_public_libraries.txt": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "empty_vintf_manifest.xml": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_configs_file:s0"
+      },
+      "enable_freeform_xr.xml": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "fstab.qcom": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_configs_file:s0"
+      },
+      "hals.conf": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_configs_file:s0"
+      },
+      "htc_cradle_battery": {
+        "mode": "0100755",
+        "uid": 0,
+        "gid": 2000,
+        "selinux": "u:object_r:shell_exec:s0"
+      },
+      "init.qcom.post_boot.sh": {
+        "mode": "0100755",
+        "uid": 0,
+        "gid": 2000,
+        "selinux": "u:object_r:vendor_qti_init_shell_exec:s0"
+      },
+      "libandroid_runtime_2d.so": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_lib_file:s0"
+      },
+      "libcodec2_vndk_ion_sys.so": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_lib_file:s0"
+      },
+      "libhtc_map_annotations_client.so": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_lib_file:s0"
+      },
+      "libhtc_scene_planes_client.so": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_lib_file:s0"
+      },
+      "libhtc_spaces_client.so": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_lib_file:s0"
+      },
+      "libkeymaster3device.so": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:same_process_hal_file:s0"
+      },
+      "liblambda_ape.so": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_file:s0"
+      },
+      "libopenxr_android.so": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_lib_file:s0"
+      },
+      "libvivexr_controller_tracking_client.so": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_lib_file:s0"
+      },
+      "libvivexr_hand_gestures_client.so": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_lib_file:s0"
+      },
+      "libvivexr_hand_joints_client.so": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_lib_file:s0"
+      },
+      "libvivexr_imu_head_tracking_client.so": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_lib_file:s0"
+      },
+      "llndk.libraries.30.txt": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "no_nfc.xml": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_configs_file:s0"
+      },
+      "odm_build.prop": {
+        "mode": "0100600",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_configs_file:s0"
+      },
+      "privapp-permissions-vive-boundary.xml": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "product_build.prop": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "public.libraries.txt": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "sensors.vive_wear.so": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_file:s0"
+      },
+      "skip_bpf.o": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "soft_km3": {
+        "mode": "0100755",
+        "uid": 0,
+        "gid": 2000,
+        "selinux": "u:object_r:hal_keymaster_default_exec:s0"
+      },
+      "startup.rc": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "surfaceflinger": {
+        "mode": "0100755",
+        "uid": 0,
+        "gid": 2000,
+        "selinux": "u:object_r:surfaceflinger_exec:s0"
+      },
+      "system_build.prop": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "system_ext_build.prop": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "task_profiles.json": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:task_profiles_file:s0"
+      },
+      "thermal-engine.cpu-named": {
+        "mode": "0100755",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_file:s0"
+      },
+      "vendor_build.prop": {
+        "mode": "0100600",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_file:s0"
+      },
+      "vendor_default.prop": {
+        "mode": "0100600",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_file:s0"
+      },
+      "vendor_property_contexts": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_configs_file:s0"
+      },
+      "vendor_vintf_manifest.xml": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_configs_file:s0"
+      },
+      "vive_audio_policy_configuration.xml": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_configs_file:s0"
+      },
+      "vive_boundary_privapp/ViveXrBoundarySettings.apk": {
+        "mode": "0100444",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "vive_ctrl_bridge": {
+        "mode": "0100755",
+        "uid": 0,
+        "gid": 2000,
+        "selinux": "u:object_r:shell_exec:s0"
+      },
+      "vive_displayconfig/default.xml": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "vive_displayconfig/display_id_129.xml": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "vive_displayconfig/display_port_129.xml": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "vive_horus_daemon": {
+        "mode": "0100755",
+        "uid": 0,
+        "gid": 2000,
+        "selinux": "u:object_r:shell_exec:s0"
+      },
+      "vive_mixer_paths_vive.xml": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_configs_file:s0"
+      },
+      "vive_optics_init": {
+        "mode": "0100755",
+        "uid": 0,
+        "gid": 2000,
+        "selinux": "u:object_r:shell_exec:s0"
+      },
+      "vive_opx_etc/config.json": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_configs_file:s0"
+      },
+      "vive_opx_etc/opx_manifest_vive_calibration_client.json": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:vendor_configs_file:s0"
+      },
+      "vive_thermal_hal": {
+        "mode": "0100755",
+        "uid": 0,
+        "gid": 2000,
+        "selinux": "u:object_r:hal_thermal_default_exec:s0"
+      },
+      "vive_thermal_launcher": {
+        "mode": "0100755",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:shell_exec:s0"
+      },
+      "vive_xr_cfg/device_config.json": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "vive_xr_cfg/input_config.json": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "vive_xr_cfg/interaction_profile_config.json": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "vive_xr_cfg/runtime_policy_config.json": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      },
+      "xr_device_config.json": {
+        "mode": "0100644",
+        "uid": 0,
+        "gid": 0,
+        "selinux": "u:object_r:system_file:s0"
+      }
+    }
+  }
+}

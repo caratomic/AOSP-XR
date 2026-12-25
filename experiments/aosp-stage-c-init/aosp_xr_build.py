@@ -21,6 +21,7 @@ if str(SCRIPT_DIR) not in sys.path:
 SUBCOMMANDS = {
     "ota": ("extract_vive_965", "Authenticate & reconstruct allowlisted HTC .965 OS partitions", ()),
     "partitions": ("bake_aosp_xr_partitions", "Bake & verify system/product/vendor/odm/vbmeta_system + VNDK-30 APEX", ()),
+    "prepare-config": ("prepare_aosp_config", "Assemble verified config tree locally from indie kit + .965 + 34_r04", ()),
     "boot": ("build_clean_boot", "Assemble deterministic slot-agnostic Stage-C boot.img from scratch", ()),
     "sign-kit": ("build_clean_boot", "Sign boot.img with delivery/startup AVB props, build vbmeta.img, verify 9-image AVB", ("sign-kit",)),
     "install": ("aosp_xr_install", "Host-native slot-agnostic USB installer (targets inactive slot)", ()),
@@ -28,7 +29,7 @@ SUBCOMMANDS = {
 
 
 def _print_help() -> None:
-    print("usage: aosp_xr_build.py <ota|partitions|boot|sign-kit|install> [args...]\n")
+    print("usage: aosp_xr_build.py <ota|partitions|prepare-config|boot|sign-kit|install> [args...]\n")
     print("Subcommands:")
     for name, (_, desc, _) in SUBCOMMANDS.items():
         print(f"  {name:<12} {desc}")

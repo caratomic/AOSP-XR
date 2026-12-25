@@ -39,11 +39,11 @@ COPY experiments/aosp-stage-c-init/aosp_xr_build.py \
      experiments/aosp-stage-c-init/build_clean_boot.py \
      experiments/aosp-stage-c-init/bake_aosp_xr_partitions.py \
      experiments/aosp-stage-c-init/extract_vive_965.py \
+     experiments/aosp-stage-c-init/prepare_aosp_config.py \
+     experiments/aosp-stage-c-init/config_patch_spec.json \
      /workspace/experiments/aosp-stage-c-init/
 COPY experiments/aosp-stage-c-init/src/ /workspace/experiments/aosp-stage-c-init/src/
-COPY experiments/foundation-965-relay-b1/build_b1.py /workspace/experiments/foundation-965-relay-b1/
-COPY experiments/foundation-965-relay-b1/relay/ /workspace/experiments/foundation-965-relay-b1/relay/
-COPY experiments/foundation-965-b2-vk/build_b2_vk.py /workspace/experiments/foundation-965-b2-vk/
+COPY experiments/aosp-stage-c-init/relay_support/ /workspace/experiments/aosp-stage-c-init/relay_support/
 COPY experiments/foundation-965-stage-c/relay_cfg/core.c \
      experiments/foundation-965-stage-c/relay_cfg/relay.h \
      /workspace/experiments/foundation-965-stage-c/relay_cfg/
