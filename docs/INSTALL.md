@@ -2,7 +2,7 @@
 
 This guide walks you end-to-end from an unlocked stock HTC VIVE XR Elite (`1.0.999.738` or `1.0.999.508`) to running **Android XR 14 (`34_r04`) at 90 Hz** with SELinux Enforcing and dual-slot A/B coexistence alongside stock VIVE OS.
 
-> **Bring-Your-Own-Inputs (Zero Proprietary Redistribution):** Neither this repository nor the `v0.1.0` release tarball contains any Google, HTC, or Qualcomm firmware binaries, APKs, or private signing keys. Every proprietary file is extracted and deterministically patched locally on your own machine from your own headset backup, HTC's signed OTA, and Google's official Android XR SDK image.
+> **Bring-Your-Own-Inputs (Zero Proprietary Redistribution):** Neither this repository nor the `v0.1.1` release tarball contains any Google, HTC, or Qualcomm firmware binaries, APKs, or private signing keys. Every proprietary file is extracted and deterministically patched locally on your own machine from your own headset backup, HTC's signed OTA, and Google's official Android XR SDK image.
 
 ---
 
@@ -46,13 +46,13 @@ git clone https://github.com/caratomic/AOSP-XR.git
 1. **Google Android XR 14 preview SDK zip (`34_r04`):**
    - Place `xr-preview-arm64-v8a-playstore-34_r04.zip` in `~/aosp-xr-work/inputs/`.
    - Locate your Android SDK API 34 `android.jar` (e.g. `~/Android/Sdk/platforms/android-34/android.jar`).
-2. **Precompiled 100% Apache-2.0 Indie Kit (`v0.1.0`):**
-   - Download `aosp-xr-v0.1.0-vive-xr-elite-indie-kit.tar.gz` and `SHA256SUMS.txt` from the [v0.1.0 GitHub Release](https://github.com/caratomic/AOSP-XR/releases/tag/v0.1.0), verify, and unpack:
+2. **Precompiled 100% Apache-2.0 Indie Kit (`v0.1.1`):**
+   - Download `aosp-xr-v0.1.1-vive-xr-elite-indie-kit.tar.gz` and `SHA256SUMS.txt` from the [v0.1.1 GitHub Release](https://github.com/caratomic/AOSP-XR/releases/tag/v0.1.1), verify, and unpack:
      ```bash
      cd ~/aosp-xr-work/inputs
      sha256sum -c SHA256SUMS.txt
-     tar -xzf aosp-xr-v0.1.0-vive-xr-elite-indie-kit.tar.gz
-     # Unpacks ./aosp-xr-v0.1.0-vive-xr-elite-indie-kit/{tree,crt}/
+     tar -xzf aosp-xr-v0.1.1-vive-xr-elite-indie-kit.tar.gz
+     # Unpacks ./aosp-xr-v0.1.1-vive-xr-elite-indie-kit/{tree,crt}/
      ```
 3. **Your ADB public key:**
    - Usually `~/.android/adbkey.pub` (generated automatically the first time you run `adb start-server`).
@@ -192,7 +192,7 @@ Combine the unpacked Apache-2.0 indie kit with your `.965` and `34_r04` images. 
 
 ```bash
 python3 experiments/aosp-stage-c-init/aosp_xr_build.py prepare-config \
-  --indie-kit-dir ~/aosp-xr-work/inputs/aosp-xr-v0.1.0-vive-xr-elite-indie-kit \
+  --indie-kit-dir ~/aosp-xr-work/inputs/aosp-xr-v0.1.1-vive-xr-elite-indie-kit \
   --htc-965-dir ~/aosp-xr-work/htc-965 \
   --sdk-zip ~/aosp-xr-work/inputs/xr-preview-arm64-v8a-playstore-34_r04.zip \
   --out-dir ~/aosp-xr-work/out/prepared-config

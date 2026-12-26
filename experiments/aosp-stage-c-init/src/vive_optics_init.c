@@ -1006,9 +1006,10 @@ int main(int argc, char** argv) {
         (void)run_cmd(vol_sys);
         (void)run_cmd(vol_ring);
 
-        /* One-time idempotent fresh-userdata first-boot seed: direct hand rays (input_pointer=2)
-         * and provisioned setup state so hands and Guardian/Boundary work immediately on boot #1
-         * without overriding any later user settings on subsequent reboots. */
+        /* One-time idempotent fresh-userdata first-boot seed: direct hand rays (input_pointer=2),
+         * provisioned setup state, and adb_enabled=1 (so AdbDebuggingManager binds /dev/socket/adbd
+         * and pops up the native "Allow USB debugging?" dialog for any new host) without overriding
+         * any later user settings on subsequent reboots. */
         int fb_seed = 0;
         static const char kFirstBootSeedMarker[] = "/data/.aosp_xr_firstboot_seeded_v1";
         if (access(kFirstBootSeedMarker, F_OK) != 0) {
@@ -1018,10 +1019,16 @@ int main(int argc, char** argv) {
                                         (char*)"global", (char*)"device_provisioned", (char*)"1", NULL };
             char* const setup_args[] = { (char*)"/system/bin/settings", (char*)"put",
                                          (char*)"secure", (char*)"user_setup_complete", (char*)"1", NULL };
+            char* const dev_args[] = { (char*)"/system/bin/settings", (char*)"put",
+                                       (char*)"global", (char*)"development_settings_enabled", (char*)"1", NULL };
+            char* const adb_args[] = { (char*)"/system/bin/settings", (char*)"put",
+                                       (char*)"global", (char*)"adb_enabled", (char*)"1", NULL };
             int p_rc = run_cmd(ptr_args);
             int g_rc = run_cmd(prov_args);
             int u_rc = run_cmd(setup_args);
-            if (p_rc == 0 && g_rc == 0 && u_rc == 0) {
+            int dev_rc = run_cmd(dev_args);
+            int adb_rc = run_cmd(adb_args);
+            if (p_rc == 0 && g_rc == 0 && u_rc == 0 && dev_rc == 0 && adb_rc == 0) {
                 int mfd = open(kFirstBootSeedMarker, O_WRONLY | O_CREAT | O_EXCL | O_CLOEXEC, 0644);
                 if (mfd >= 0) {
                     (void)write(mfd, "1\n", 2);
